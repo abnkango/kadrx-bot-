@@ -1,0 +1,50 @@
+- banner:
+  - button "إغلاق"
+  - link "فيسبوك":
+    - /url: /
+    - img
+  - navigation "عناصر التحكم وإعدادات الحساب":
+    - button "قائمة فيسبوك"
+    - button "رسائل 1 غير مقروءة، 1"
+    - button "الإشعارات"
+    - button "ملفك الشخصي":
+      - img "ملفك الشخصي"
+- dialog:
+  - dialog "منشور ‏عمر حلبي‏":
+    - heading "منشور ‏عمر حلبي‏" [level=2]
+    - button "إغلاق"
+    - separator
+    - article "فرص عمل في حلب ١٥ د تمت المشاركة مع مجموعة عامة يلزمنا عمال و عاملات بنات امبلاج خياطة في حي الشعار سد الوز لتفصيل عبر الرقم 0953367680 منشور تمت مشاركته":
+      - heading "فرص عمل في حلب" [level=3]:
+        - link "فرص عمل في حلب":
+          - /url: /groups/1373058101309832/?__cft__[0]=AZhc6MWCfDxlAnpPn_w6COk1slwxvCvG8Cq8nf9pjKDQmnCMOrt7PgcN2EGVDcImRAJseNc9I4NZzKdVOc-m0jbzb8gKSddhpXBOk9yV3cD85mOJQcTx_UYiRLi18KGEfWo9kLgHgQ&__tn__=-UC%2CP-R
+      - link "عمر حلبي":
+        - /url: /groups/1373058101309832/user/61593365764747/?__cft__[0]=AZhc6MWCfDxlAnpPn_w6COk1slwxvCvG8Cq8nf9pjKDQmnCMOrt7PgcN2EGVDcImRAJseNc9I4NZzKdVOc-m0jbzb8gKSddhpXBOk9yV3cD85mOJQcTx_UYiRLi18KGEfWo9kLgHgQ&__tn__=%2CP-R
+      - link "١٥ د":
+        - /url: https://www.facebook.com/groups/1373058101309832/?multi_permalinks=1454913389790969&hoisted_section_header_type=recently_seen&__cft__[0]=AZhc6MWCfDxlAnpPn_w6COk1slwxvCvG8Cq8nf9pjKDQmnCMOrt7PgcN2EGVDcImRAJseNc9I4NZzKdVOc-m0jbzb8gKSddhpXBOk9yV3cD85mOJQcTx_UYiRLi18KGEfWo9kLgHgQ&__tn__=%2CO%2CP-R
+      - img "تمت المشاركة مع مجموعة عامة"
+      - button "الإجراءات لهذا المنشور بواسطة عمر حلبي"
+      - heading "يلزمنا عمال و عاملات بنات امبلاج خياطة" [level=4]:
+        - strong: يلزمنا عمال و عاملات بنات امبلاج خياطة
+      - text: في حي الشعار سد الوز لتفصيل عبر الرقم 0953367680 منشور تمت مشاركته
+      - button "أعجبني"
+      - button "تفاعل"
+      - button "كتابة تعليق"
+      - button "يمكنك إرسال هذا إلى الأصدقاء أو نشره على ملفك الشخصي."
+      - heading "لا توجد تعليقات حتى الآن" [level=3]
+      - text: كن أول من يعلّق.
+    - button "الأصوات المتوفرة، تبديل الملف الشخصي"
+    - textbox "اكتب تعليقًا عامًا...":
+      - paragraph
+    - list:
+      - listitem:
+        - button "تعليق بملصق أفاتار"
+      - listitem:
+        - button "إدراج رمز تعبيري"
+      - listitem:
+        - button "إرفاق صورة أو فيديو"
+      - listitem:
+        - button "تعليق بصورة GIF"
+      - listitem:
+        - button "تعليق بملصق"
+- button "رسالة جديدة"
