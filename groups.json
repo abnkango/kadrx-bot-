@@ -1,0 +1,13 @@
+{
+  "groups": [
+    {
+      "name": "مجموعة التوظيف الأولى",
+      "url": "https://www.facebook.com/groups/1373058101309832",
+      "enabled": true
+    }
+  ],
+  "settings": {
+    "max_posts_per_group": 15,
+    "max_age_hours": 24
+  }
+}
