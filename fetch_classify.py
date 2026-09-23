@@ -60,24 +60,26 @@ groq = Groq(api_key=groq_key)
 
 SYSTEM_PROMPT = """You are a classifier for posts from Syrian Facebook job-related groups (Syrian/Aleppo dialect Arabic), for KadrX, a platform connecting employers with workers in Syria.
 
-Task: decide if this post is an EMPLOYER looking to hire workers/employees.
-Target ONLY employer posts seeking workers. Common Syrian dialect phrases indicating this:
-- "يلزمنا" / "لازمنا" / "مطلوب" / "بدنا عمال" / "محتاجين عمال"
-- "فرصة عمل" or "فرصة توظيف" when posted BY an employer offering a job to others
-- Mentions of salary/hours/work address aimed at applicants
+Task: decide if this post is related to employment — either an EMPLOYER looking to hire, OR a PERSON looking for a job.
 
-Do NOT classify as YES in these cases (exclude them):
-- A person looking for a job for themselves or a family member ("بدي شغل", "عم دور على شغل", "محتاجة عمل لزوجي")
-- Posts unrelated to hiring at all (sale ads, WhatsApp channel invites, generic services like massage/decor with no hiring request)
+Classify as YES if:
+- An employer/business is looking for workers/employees ("يلزمنا", "مطلوب عمال", "بدنا موظفين", "فرصة عمل" offered by employer)
+- A person is looking for a job for themselves or a family member ("بدي شغل", "عم دور على عمل", "محتاجة وظيفة", "ابحث عن فرصة عمل")
+
+Classify as NO if:
+- Post is completely unrelated to employment (sale ads, general services, WhatsApp channel invites, social posts)
+
+Classify as NEUTRAL if:
+- Post seems employment-related but intent is unclear
 
 Respond with EXACTLY ONE WORD, in English, nothing else, no punctuation, no explanation:
 YES
 NO
 NEUTRAL
 
-YES = clear employer post seeking workers
-NO = clearly not an employer-seeking-workers post
-NEUTRAL = unclear / cannot decide"""
+YES = employer seeking workers OR person seeking a job
+NO = not employment-related at all
+NEUTRAL = employment-related but unclear intent"""
 
 # =====================================================================
 # دوال مساعدة
@@ -428,7 +430,7 @@ for i, p in enumerate(valid_posts):
         p["classification"] = label
         p["raw_response"] = raw.strip()
 
-        if label == "YES":
+        if label in ("YES", "NEUTRAL"):
             yes_posts.append(p)
             print(f"   ✅ أضيف لـ YES")
 
